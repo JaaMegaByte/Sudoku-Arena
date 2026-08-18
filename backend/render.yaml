@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: sudoku-arena-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: CLIENT_ORIGIN
+        value: https://yoursite.infinityfreeapp.com
+      # PORT is provided automatically by Render, no need to set it
